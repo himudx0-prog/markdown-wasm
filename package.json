@@ -30,7 +30,7 @@
     "typescript": "^5.7.3",
     "vite-plugin-top-level-await": "^1.5.0",
     "vite-plugin-wasm": "^3.4.1",
-    "vitest": "^3.0.5",
+    "vitest": "^4.1.11",
     "wasm-pack": "^0.13.1"
   }
 }
